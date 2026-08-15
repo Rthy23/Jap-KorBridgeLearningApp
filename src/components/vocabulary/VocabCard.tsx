@@ -92,7 +92,7 @@ const VocabCard = ({ word, onSwipeNext, onSwipePrev, className }: VocabCardProps
               )}
             </div>
 
-            <div className="flex flex-1 items-start justify-center gap-2 px-1">
+            <div className="flex flex-1 items-center justify-center gap-2 px-1">
               {/* Japanese column */}
               <div className="min-w-0 flex-1 text-center">
                 <p className="mb-3 text-xs font-medium text-accentJp">日本語</p>
@@ -102,12 +102,15 @@ const VocabCard = ({ word, onSwipeNext, onSwipePrev, className }: VocabCardProps
                       <span className="mb-1 block h-4 text-xs font-normal leading-none text-muted-foreground">
                         {segment.reading || "\u00A0"}
                       </span>
-                      <span className="block text-2xl font-semibold leading-none text-foreground">
+                      <span className="block text-4xl font-bold leading-none text-foreground">
                         {segment.text}
                       </span>
                     </span>
                   ))}
                 </div>
+                <p className="invisible mt-2 text-lg tracking-wide" aria-hidden="true">
+                  &nbsp;
+                </p>
               </div>
 
               <div className="flex shrink-0 items-center justify-center self-center rounded-full bg-muted p-2">
