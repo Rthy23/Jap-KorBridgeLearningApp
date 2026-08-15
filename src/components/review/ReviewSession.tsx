@@ -85,7 +85,7 @@ const ReviewSession = ({ words }: ReviewSessionProps) => {
           transition={{ duration: 0.2 }}
           className="flex min-h-[320px] flex-col items-center justify-center gap-6 rounded-2xl border border-border bg-card p-6 text-center shadow-lg"
         >
-          <p className="text-4xl font-semibold leading-[2.4] text-foreground">
+          <p className="text-2xl font-medium leading-[2.4] text-muted-foreground">
             {word!.japanese.segments.map((segment, i) =>
               segment.reading ? (
                 <ruby key={i}>
@@ -111,7 +111,7 @@ const ReviewSession = ({ words }: ReviewSessionProps) => {
               transition={{ duration: 0.2 }}
               className="flex flex-col items-center gap-2 border-t border-border pt-5"
             >
-              <p className="text-3xl font-semibold text-accentKr">
+              <p className="text-5xl font-bold text-accentKr">
                 {word!.korean.hangul}
               </p>
               <p className="text-lg text-muted-foreground">
