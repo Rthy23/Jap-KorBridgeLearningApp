@@ -53,6 +53,10 @@ export default {
 				DEFAULT: 'hsl(var(--accent-kr))',
 				foreground: 'hsl(var(--accent-kr-foreground))'
 			},
+			accentGold: {
+				DEFAULT: 'hsl(var(--accent-gold))',
+				foreground: 'hsl(var(--accent-gold-foreground))'
+			},
 				popover: {
 					DEFAULT: 'hsl(var(--popover))',
 					foreground: 'hsl(var(--popover-foreground))'

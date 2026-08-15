@@ -23,6 +23,9 @@
     --accent-kr: 188 68% 40%;
     --accent-kr-foreground: 0 0% 100%;
 
+    --accent-gold: 43 89% 48%;
+    --accent-gold-foreground: 38 45% 16%;
+
     --secondary: 210 40% 96.1%;
     --secondary-foreground: 222.2 47.4% 11.2%;
 
@@ -76,6 +79,9 @@
 
     --accent-kr: 188 60% 45%;
     --accent-kr-foreground: 0 0% 100%;
+
+    --accent-gold: 43 80% 58%;
+    --accent-gold-foreground: 38 45% 14%;
 
     --secondary: 217.2 32.6% 17.5%;
     --secondary-foreground: 210 40% 98%;
