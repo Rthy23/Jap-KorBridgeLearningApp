@@ -20,7 +20,8 @@ export interface VocabWord {
   };
   korean: {
     hangul: string;
-    romanization: string;
+    /** Romanization split per hangul syllable, joined with spaces when rendered */
+    romanization: string[];
   };
   zh: string;
   en: string;
@@ -32,7 +33,7 @@ export const mockVocabulary: VocabWord[] = [
     id: "1",
     isSinoCognate: true,
     japanese: { segments: [{ text: "勉強", reading: "べんきょう" }] },
-    korean: { hangul: "공부", romanization: "gongbu" },
+    korean: { hangul: "공부", romanization: ["gong", "bu"] },
     zh: "學習",
     en: "study",
     example: {
@@ -45,7 +46,7 @@ export const mockVocabulary: VocabWord[] = [
     id: "2",
     isSinoCognate: true,
     japanese: { segments: [{ text: "図書館", reading: "としょかん" }] },
-    korean: { hangul: "도서관", romanization: "doseogwan" },
+    korean: { hangul: "도서관", romanization: ["do", "seo", "gwan"] },
     zh: "圖書館",
     en: "library",
     example: {
@@ -63,7 +64,7 @@ export const mockVocabulary: VocabWord[] = [
         { text: "べる" },
       ],
     },
-    korean: { hangul: "먹다", romanization: "meokda" },
+    korean: { hangul: "먹다", romanization: ["meok", "da"] },
     zh: "吃",
     en: "to eat",
     example: {
@@ -76,7 +77,7 @@ export const mockVocabulary: VocabWord[] = [
     id: "4",
     isSinoCognate: true,
     japanese: { segments: [{ text: "家族", reading: "かぞく" }] },
-    korean: { hangul: "가족", romanization: "gajok" },
+    korean: { hangul: "가족", romanization: ["ga", "jok"] },
     zh: "家人",
     en: "family",
     example: {
@@ -94,7 +95,7 @@ export const mockVocabulary: VocabWord[] = [
         { text: "る" },
       ],
     },
-    korean: { hangul: "보다", romanization: "boda" },
+    korean: { hangul: "보다", romanization: ["bo", "da"] },
     zh: "看",
     en: "to see / watch",
     example: {

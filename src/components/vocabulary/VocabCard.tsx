@@ -92,36 +92,39 @@ const VocabCard = ({ word, onSwipeNext, onSwipePrev, className }: VocabCardProps
               )}
             </div>
 
-            <div className="flex flex-1 items-center justify-center gap-2 px-1">
+            <div className="flex flex-1 items-start justify-center gap-2 px-1">
               {/* Japanese column */}
               <div className="min-w-0 flex-1 text-center">
                 <p className="mb-3 text-xs font-medium text-accentJp">日本語</p>
-                <p className="text-2xl font-semibold leading-[2.6] text-foreground">
-                  {word.japanese.segments.map((segment, i) =>
-                    segment.reading ? (
-                      <ruby key={i}>
+                <div className="flex items-end justify-center gap-0.5">
+                  {word.japanese.segments.map((segment, i) => (
+                    <span key={i} className="flex flex-col items-center">
+                      <span className="mb-1 block h-4 text-xs font-normal leading-none text-muted-foreground">
+                        {segment.reading || "\u00A0"}
+                      </span>
+                      <span className="block text-2xl font-semibold leading-none text-foreground">
                         {segment.text}
-                        <rt className="text-xs font-normal text-muted-foreground">
-                          {segment.reading}
-                        </rt>
-                      </ruby>
-                    ) : (
-                      <span key={i}>{segment.text}</span>
-                    )
-                  )}
-                </p>
+                      </span>
+                    </span>
+                  ))}
+                </div>
               </div>
 
-              <div className="flex shrink-0 items-center justify-center rounded-full bg-muted p-2">
+              <div className="flex shrink-0 items-center justify-center self-center rounded-full bg-muted p-2">
                 <ArrowLeftRight className="h-4 w-4 text-primary" />
               </div>
 
               {/* Korean column */}
               <div className="min-w-0 flex-1 text-center">
                 <p className="mb-3 text-xs font-medium text-accentKr">한국어</p>
-                <p className="text-4xl font-bold text-foreground">{word.korean.hangul}</p>
-                <p className="mt-2 text-lg text-muted-foreground">
-                  {word.korean.romanization}
+                <div className="flex flex-col items-center">
+                  <span aria-hidden="true" className="mb-1 block h-4" />
+                  <span className="block text-4xl font-bold leading-none text-foreground">
+                    {word.korean.hangul}
+                  </span>
+                </div>
+                <p className="mt-2 text-lg tracking-wide text-muted-foreground">
+                  {word.korean.romanization.join(" ")}
                 </p>
               </div>
             </div>

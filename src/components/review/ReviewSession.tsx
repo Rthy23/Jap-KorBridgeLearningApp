@@ -114,8 +114,8 @@ const ReviewSession = ({ words }: ReviewSessionProps) => {
               <p className="text-5xl font-bold text-accentKr">
                 {word!.korean.hangul}
               </p>
-              <p className="text-lg text-muted-foreground">
-                {word!.korean.romanization}
+              <p className="text-lg tracking-wide text-muted-foreground">
+                {word!.korean.romanization.join(" ")}
               </p>
               <p className="mt-2 text-sm text-muted-foreground/80">{word!.zh}</p>
               <p className="text-sm text-muted-foreground/80">{word!.en}</p>
