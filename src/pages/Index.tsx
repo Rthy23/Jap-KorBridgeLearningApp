@@ -1,4 +1,5 @@
 import { BookOpen, ChevronRight, Sparkles } from "lucide-react";
+import { Link } from "react-router-dom";
 import AppShell from "@/components/layouts/AppShell";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -48,9 +49,11 @@ const Index = () => {
             <BookOpen className="h-4 w-4" />
             <span>上次學到：日常問候語</span>
           </div>
-          <Button size="lg" className="w-full text-base font-semibold">
-            繼續學習
-            <ChevronRight className="h-5 w-5" />
+          <Button asChild size="lg" className="w-full text-base font-semibold">
+            <Link to="/review">
+              繼續學習
+              <ChevronRight className="h-5 w-5" />
+            </Link>
           </Button>
         </div>
       </section>

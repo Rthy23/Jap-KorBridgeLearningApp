@@ -2,6 +2,7 @@ import Index from "./pages/Index";
 import Vocabulary from "./pages/Vocabulary";
 import Grammar from "./pages/Grammar";
 import Profile from "./pages/Profile";
+import Review from "./pages/Review";
 import NotFound from "./pages/NotFound";
 
 export const routers = [
@@ -24,6 +25,11 @@ export const routers = [
     path: "/profile",
     name: "profile",
     element: <Profile />,
+  },
+  {
+    path: "/review",
+    name: "review",
+    element: <Review />,
   },
   /* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */
   {

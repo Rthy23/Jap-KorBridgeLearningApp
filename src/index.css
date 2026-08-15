@@ -31,6 +31,13 @@
     --role-verb: 25 95% 50%;
     --role-particle: 215 16% 55%;
 
+    --rating-hard: 25 90% 55%;
+    --rating-hard-foreground: 0 0% 100%;
+    --rating-good: 142 65% 38%;
+    --rating-good-foreground: 0 0% 100%;
+    --rating-easy: 217 85% 55%;
+    --rating-easy-foreground: 0 0% 100%;
+
     --secondary: 210 40% 96.1%;
     --secondary-foreground: 222.2 47.4% 11.2%;
 
@@ -92,6 +99,13 @@
     --role-object: 142 55% 55%;
     --role-verb: 25 90% 60%;
     --role-particle: 215 15% 65%;
+
+    --rating-hard: 25 85% 60%;
+    --rating-hard-foreground: 0 0% 100%;
+    --rating-good: 142 50% 48%;
+    --rating-good-foreground: 0 0% 100%;
+    --rating-easy: 217 80% 65%;
+    --rating-easy-foreground: 0 0% 100%;
 
     --secondary: 217.2 32.6% 17.5%;
     --secondary-foreground: 210 40% 98%;

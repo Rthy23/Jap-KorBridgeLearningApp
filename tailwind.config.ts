@@ -61,6 +61,18 @@ export default {
 			roleObject: 'hsl(var(--role-object))',
 			roleVerb: 'hsl(var(--role-verb))',
 			roleParticle: 'hsl(var(--role-particle))',
+			ratingHard: {
+				DEFAULT: 'hsl(var(--rating-hard))',
+				foreground: 'hsl(var(--rating-hard-foreground))'
+			},
+			ratingGood: {
+				DEFAULT: 'hsl(var(--rating-good))',
+				foreground: 'hsl(var(--rating-good-foreground))'
+			},
+			ratingEasy: {
+				DEFAULT: 'hsl(var(--rating-easy))',
+				foreground: 'hsl(var(--rating-easy-foreground))'
+			},
 				popover: {
 					DEFAULT: 'hsl(var(--popover))',
 					foreground: 'hsl(var(--popover-foreground))'
