@@ -1,22 +1,60 @@
-import { useTranslation } from "react-i18next";
+import { BookOpen, ChevronRight, Sparkles } from "lucide-react";
+import AppShell from "@/components/layouts/AppShell";
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 const Index = () => {
-  const { t } = useTranslation();
-
   return (
-    <div className="relative flex h-full w-full flex-col bg-gradient-to-b from-[#4E54C8] to-[#A8C0FF] p-[32px] max-md:pb-[32px] max-md:pl-[20px] max-md:pr-[20px] max-md:pt-[32px]">
-      <div className="text-[26px] text-white max-md:text-[22px]">
-        {t("common.appName")}
-      </div>
-      <div className="flex h-full flex-1 flex-col items-center justify-center">
-        <div className="text-center text-[48px] text-white max-md:text-[26px]">
-          {t("home.hero.title")}
+    <AppShell className="mx-auto max-w-md px-4 py-6">
+      <header className="mb-6 flex items-center justify-between">
+        <div>
+          <p className="text-sm text-muted-foreground">你好，歡迎回來</p>
+          <h1 className="text-xl font-semibold text-foreground">日語橋接韓語</h1>
         </div>
-        <div className="text-center text-[24px] text-white max-md:text-[16px]">
-          {t("home.hero.subtitle")}
+        <Sparkles className="h-6 w-6 text-primary" />
+      </header>
+
+      <section className="space-y-6">
+        <Card className="border-primary/10 bg-muted/40">
+          <CardHeader className="pb-2">
+            <p className="text-sm font-medium text-muted-foreground">
+              今日待複習
+            </p>
+            <CardTitle className="text-sm font-medium text-muted-foreground">
+              詞彙
+            </CardTitle>
+          </CardHeader>
+          <CardContent className="space-y-5">
+            <div className="flex items-baseline gap-2">
+              <span className="text-5xl font-bold tabular-nums text-primary">
+                12
+              </span>
+              <span className="text-lg text-muted-foreground">個詞彙</span>
+            </div>
+            <div className="flex flex-wrap items-center gap-2">
+              <Badge className="bg-accentJp px-4 py-1.5 text-lg font-semibold text-accentJp-foreground">
+                日本語
+              </Badge>
+              <Badge className="bg-accentKr px-4 py-1.5 text-lg font-semibold text-accentKr-foreground">
+                한국어
+              </Badge>
+            </div>
+          </CardContent>
+        </Card>
+
+        <div className="space-y-3">
+          <div className="flex items-center gap-2 text-sm text-muted-foreground">
+            <BookOpen className="h-4 w-4" />
+            <span>上次學到：日常問候語</span>
+          </div>
+          <Button size="lg" className="w-full text-base font-semibold">
+            繼續學習
+            <ChevronRight className="h-5 w-5" />
+          </Button>
         </div>
-      </div>
-    </div>
+      </section>
+    </AppShell>
   );
 };
 

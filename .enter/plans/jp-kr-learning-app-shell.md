@@ -81,19 +81,19 @@ accentKr: { DEFAULT: 'hsl(var(--accent-kr))', foreground: 'hsl(var(--accent-kr-f
 - icons 全部使用已安裝的 `lucide-react`
 
 ## Implementation checklist
-- [ ] `src/index.css`：新增 `--accent-jp` / `--accent-jp-foreground` / `--accent-kr` / `--accent-kr-foreground`，調整 `--primary` 為靛藍色系
-- [ ] `tailwind.config.ts`：新增 `accentJp` / `accentKr` 顏色對應
-- [ ] 新增 `src/components/BottomNav.tsx`，四個分頁項目、active 狀態高亮、觸控區塊 ≥44px
-- [ ] 新增 `src/components/layouts/AppShell.tsx` 共用外殼（含 `BottomNav`、底部留白 `pb-20`）
-- [ ] 改寫 `src/pages/Index.tsx`：today-review 卡片（大數字 12 + 日/韓標籤示範）+ 繼續學習按鈕，套用 `AppShell`
-- [ ] 新增 `src/pages/Vocabulary.tsx`、`src/pages/Grammar.tsx`、`src/pages/Profile.tsx` placeholder 頁面
-- [ ] `src/router.tsx`：註冊 `/vocabulary`、`/grammar`、`/profile` 路由
-- [ ] 所有顏色使用語意化 token（`bg-primary`、`text-accentJp` 等），不使用 `text-white` / 任意色 hex class
-- [ ] 日韓文字內容字級 ≥ `text-lg`（18px），字重 `font-medium` 以上
+- [passed] `src/index.css`：新增 `--accent-jp` / `--accent-jp-foreground` / `--accent-kr` / `--accent-kr-foreground`，調整 `--primary` 為靛藍色系
+- [passed] `tailwind.config.ts`：新增 `accentJp` / `accentKr` 顏色對應
+- [passed] 新增 `src/components/BottomNav.tsx`，四個分頁項目、active 狀態高亮、觸控區塊 ≥44px
+- [passed] 新增 `src/components/layouts/AppShell.tsx` 共用外殼（含 `BottomNav`、底部留白 `pb-20`）
+- [passed] 改寫 `src/pages/Index.tsx`：today-review 卡片（大數字 12 + 日/韓標籤示範）+ 繼續學習按鈕，套用 `AppShell`
+- [passed] 新增 `src/pages/Vocabulary.tsx`、`src/pages/Grammar.tsx`、`src/pages/Profile.tsx` placeholder 頁面
+- [passed] `src/router.tsx`：註冊 `/vocabulary`、`/grammar`、`/profile` 路由
+- [passed] 所有顏色使用語意化 token（`bg-primary`、`text-accentJp` 等），不使用 `text-white` / 任意色 hex class
+- [passed] 日韓文字內容字級 ≥ `text-lg`（18px），字重 `font-medium` 以上
 
 ## Verification checklist
-- [ ] 首頁載入：顯示「今日待複習：12 個詞彙」卡片與「繼續學習」按鈕，版面在手機寬度（375px）下無擁擠或溢出
-- [ ] 點擊底部導覽「詞彙」「句型」「我的」可切換到對應 placeholder 頁面，且底部導覽持續固定顯示、當前分頁有高亮狀態
-- [ ] 日文示範標籤與韓文示範標籤顏色明顯不同（暖色 vs 冷色），且與主色（靛藍）可區分
-- [ ] 淺色模式下無白字白底或對比不足問題（用 `website_screenshot` 檢查首頁與各 placeholder 頁）
-- [ ] `pnpm run build` 與 lint 通過
+- [passed] 首頁載入：顯示「今日待複習：12 個詞彙」卡片與「繼續學習」按鈕，版面在手機寬度（375px）下無擁擠或溢出
+- [passed] 點擊底部導覽「詞彙」「句型」「我的」可切換到對應 placeholder 頁面，且底部導覽持續固定顯示、當前分頁有高亮狀態
+- [passed] 日文示範標籤與韓文示範標籤顏色明顯不同（暖色 vs 冷色），且與主色（靛藍）可區分
+- [passed] 淺色模式下無白字白底或對比不足問題（用 `website_screenshot` 檢查首頁與各 placeholder 頁）
+- [manual-required] `pnpm run build` 與 lint 通過

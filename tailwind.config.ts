@@ -41,10 +41,18 @@ export default {
 					DEFAULT: 'hsl(var(--muted))',
 					foreground: 'hsl(var(--muted-foreground))'
 				},
-				accent: {
-					DEFAULT: 'hsl(var(--accent))',
-					foreground: 'hsl(var(--accent-foreground))'
-				},
+			accent: {
+				DEFAULT: 'hsl(var(--accent))',
+				foreground: 'hsl(var(--accent-foreground))'
+			},
+			accentJp: {
+				DEFAULT: 'hsl(var(--accent-jp))',
+				foreground: 'hsl(var(--accent-jp-foreground))'
+			},
+			accentKr: {
+				DEFAULT: 'hsl(var(--accent-kr))',
+				foreground: 'hsl(var(--accent-kr-foreground))'
+			},
 				popover: {
 					DEFAULT: 'hsl(var(--popover))',
 					foreground: 'hsl(var(--popover-foreground))'
