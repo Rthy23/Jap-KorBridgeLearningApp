@@ -57,6 +57,10 @@ export default {
 				DEFAULT: 'hsl(var(--accent-gold))',
 				foreground: 'hsl(var(--accent-gold-foreground))'
 			},
+			roleSubject: 'hsl(var(--role-subject))',
+			roleObject: 'hsl(var(--role-object))',
+			roleVerb: 'hsl(var(--role-verb))',
+			roleParticle: 'hsl(var(--role-particle))',
 				popover: {
 					DEFAULT: 'hsl(var(--popover))',
 					foreground: 'hsl(var(--popover-foreground))'
